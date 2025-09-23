@@ -1,0 +1,74 @@
+//MEDIA
+$xs: 399px;
+$sm: 576px;
+$md: 768px;
+$lg: 992px;
+$xl: 1200px;
+$xxl: 1400px;
+
+:root {
+
+  ///// FONTS
+  --font-main: 'Montserrat', sans-serif;
+  --font-secondary:'' , var(--font-main);
+
+  ///// COLORS-STATIC_GLOBAL
+  --c-white: #FFFFFF;
+  --c-white-rgb:255,255,255;
+  --c-black: #000000;
+  --c-black-rgb:0,0,0;
+
+  --c-ui-black:initial;
+  --c-ui-white:initial;
+  --c-ui-white-hover:initial;
+  --c-ui-grey:initial;
+  --c-ui-grey-hover: initial;
+  --c-ui-accent:initial;
+  --c-ui-accent-hover:initial;
+
+
+  --c-ui-error:red;
+  --c-ui-warning:#f4433e;
+  --c-ui-alert:orange;
+  --c-ui-sucess:green;
+
+  ///// SIZES
+  --scale-unit-rem: .1rem;
+
+  --container: initial;
+  --container-pd-value:initial;
+  --container-pd: calc(var(--scale-unit-rem) * var(--container-pd-value));
+  --container-width: calc(var(--container) + (var(--container-pd) * 2));
+
+
+  --topography-h1-fs:initial;
+  --topography-h2-fs:initial;
+  --topography-h3-fs:initial;
+  --topography-h4-fs:initial;
+  --topography-h5-fs:initial;
+  --topography-p-fs:initial;
+
+
+  --typography-fs-xs:calc(24px + 16 * (100vw / var(--container-width)));
+
+  --topography-heading-lh:initial;
+  --topography-p-lh:initial;
+  --topography-basic-lh:normal;
+
+  --topography-fw-600:600;
+  --topography-fw-500:500;
+  --topography-fw-normal:normal;
+  --topography-fw-300:300;
+
+  --headerHeight:initial;
+  --100vh:100vh;
+  --100vw:100vw;
+
+  -ui-border-width:initial;
+  --ui-border-radius:initial;
+  --ui-border-radius-sm:initial;
+  --ui-border-radius-md:initial;
+
+  --transtion:.5s cubic-bezier(.55,0,.1,1);
+}
+

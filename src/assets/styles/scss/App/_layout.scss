@@ -1,0 +1,75 @@
+.visually-hidden {
+  position: absolute;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 0;
+  border: 0;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+
+.content--hidden {
+  visibility: hidden;
+}
+
+.display--none {
+  display: none;
+}
+
+
+//flex
+.row {
+  display: flex;
+  flex-wrap: wrap;
+
+  &.align-baseline {
+    align-items: baseline;
+  }
+
+  &.align-center {
+    align-items: center;
+  }
+
+  &.align-start {
+    align-items: flex-start;
+  }
+
+  &.align-end {
+    align-items: flex-end;
+  }
+
+  &.md-2 {
+    margin-left: -2rem;
+    margin-right: 2rem;
+  }
+
+  .col {
+    flex: 1;
+    max-width: 100%;
+  }
+
+  @media(min-width: 568px) and (max-aspect-ratio: 13 / 9),
+  (min-width: 668px) and (min-height: 416px), (min-width: 980px) {
+    .col {
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+  }
+}
+
+//MARGIN
+.mt-auto {
+  margin-top: auto;
+}
+
+.mr-auto {
+  margin-left: auto;
+}
+
+.mb-auto {
+  margin-bottom: auto;
+}
+
+.ml-auto {
+  margin-left: auto;
+}

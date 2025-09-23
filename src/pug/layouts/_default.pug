@@ -1,0 +1,30 @@
+doctype html
+html(lang="RU-ru")
+    block pageVariables
+    head
+        meta(charset="UTF-8")
+        meta(http-equiv="X-UA-Compatible", content="IE=edge")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title #{pageTitle}
+        meta(name='description', content= pageDescription)
+        meta(name='keywords', content= pageKeywords)
+        link(rel="stylesheet", href="assets/styles/css/main.min.css")
+        link(rel="stylesheet", href="assets/styles/css/responsive.min.css")
+
+    block body
+    body(class=`${bodyClass}`)
+
+        block header
+            include ../widgets/PageHeader/_PageHeader
+
+
+        main(class=`${mainClass}`)
+            block pageContent
+
+
+        block footer        
+            include ../widgets/PageFooter/_PageFooter
+
+
+        block scripts
+            include ../app/common/PageScripts/_main-scripts

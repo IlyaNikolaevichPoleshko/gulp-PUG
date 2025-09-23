@@ -1,0 +1,69 @@
+html {
+  line-height: 1.15;
+  font-size: 62.5%;
+  text-size-adjust: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-main);
+  font-weight: var(--topography-fw-normal);
+  line-height: var(--topography-basic-lh);
+  text-rendering: optimizeLegibility;
+  color: var(--c-black);
+  background-color: var(--c-white);
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  height: 100%;
+
+  &.overflow--hidden {
+    overflow: hidden;
+    -ms-touch-action: none;
+    touch-action: none;
+  }
+
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+
+//CONTAINERS
+.container-h,
+.container-p,
+.container-f {
+  width: 100%;
+  max-width: var(--container-width);
+  padding: 0 var(--container-pd);
+  margin: 0 auto;
+
+}
+
+.container--left {
+  padding-right: calc((100% - var(--container-width)) / 2 + var(--container-pd));
+}
+
+.container--right {
+  padding-left: calc((100% - var(--container-width)) / 2 + var(--container-pd));
+}
+
+
+.visually--hidden {
+  position: absolute;
+  clip: rect(1px, 1px, 1px, 1px);
+  padding: 0;
+  border: 0;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+}
+
+.content--hidden {
+  visibility: hidden;
+}
+
+.display--none {
+  display: none;
+}

@@ -1,0 +1,106 @@
+// ЗАГОЛОВКИ
+h1 {
+  font-size: var(--topography-h1-fs);
+}
+
+h2 {
+  font-size: var(--topography-h2-fs);
+}
+
+h3 {
+  font-size: var(--topography-h3-fs);
+}
+
+h4 {
+  font-size: var(--topography-h4-fs);
+}
+
+
+// РЕГУЛЯРНЫЕ
+h1, h2, h3, h4, h5, h6 {
+  line-height: var(--topography-heading-lh);
+  font-weight: var(--topography-fw-600);
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+p a,
+span a {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+
+p, span, a {
+  font-size: var(--topography-p-fs);
+  font-weight: var(--topography-fw-normal);
+  line-height: var(--topography-p-lh);
+}
+
+ul:not([class]),
+ol:not([class]) {
+
+  li {
+    font-size: var(--topography-p-fs);
+  }
+}
+
+
+em {
+  // Подчеркнуть текст
+}
+
+strong {
+  // Предполагает какого-либо дополнительного значения с помощью директивы сильный элемент.
+}
+
+code {
+  // Определять встроенные фрагменты кода с помощью директивы code element.
+}
+
+del {
+  // Марк документа изменения как удаленный текст с помощью директивы дель элемент.
+}
+
+ins {
+  // Знак изменения документа как текст вставлен с помощью директивы модулей элемент.
+}
+
+mark {
+  // Выделите текст без семантического значения, используя марка элемента.
+}
+
+
+q  {
+  // Определять встроенные котировок используя Q в элемент внутри Кью элемент.
+}
+
+
+abbr  {
+  //Определить аббревиатуру из сокр элемент с заголовком.
+}
+
+dfn  {
+  // Определение определение термина, используя элемент dfn с заголовком.
+}
+
+
+small  {
+
+}
+
+sub {
+
+}
+
+
+.text--center {
+  text-align: center;
+}
+
+.text--right {
+  text-align: right;
+}
