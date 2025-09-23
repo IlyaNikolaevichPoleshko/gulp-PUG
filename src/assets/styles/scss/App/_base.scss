@@ -29,24 +29,8 @@ main {
   flex: 1 0 auto;
 }
 
-
-//CONTAINERS
-.container-h,
-.container-p,
-.container-f {
-  width: 100%;
-  max-width: var(--container-width);
-  padding: 0 var(--container-pd);
-  margin: 0 auto;
-
-}
-
-.container--left {
-  padding-right: calc((100% - var(--container-width)) / 2 + var(--container-pd));
-}
-
-.container--right {
-  padding-left: calc((100% - var(--container-width)) / 2 + var(--container-pd));
+section {
+  
 }
 
 
@@ -67,3 +51,4 @@ main {
 .display--none {
   display: none;
 }
+
