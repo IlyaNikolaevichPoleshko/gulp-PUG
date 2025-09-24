@@ -5,19 +5,19 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "gulp":"gulp"
+    "gulp": "gulp"
   },
   "keywords": [],
   "author": "ilyaNikolaevich",
   "license": "ISC",
   "devDependencies": {
-    "browser-sync": "^2.27.11",
+    "browser-sync": "^3.0.4",
     "del": "^6.0.0",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-autoprefixer": "^8.0.0",
     "gulp-beautify": "^3.0.0",
     "gulp-imagemin": "^7.1.0",
-    "gulp-notify": "^4.0.0",
+    "gulp-notify": "^5.0.0",
     "gulp-plumber": "^1.2.1",
     "gulp-pug": "^5.0.0",
     "gulp-rename": "^2.0.0",
@@ -25,7 +25,7 @@
     "gulp-sass": "^5.1.0",
     "gulp-strip-css-comments": "^2.0.0",
     "gulp-uglify": "^3.0.2",
-    "panini": "^1.7.2",
+    "panini": "^0.1.1",
     "sass": "^1.58.0"
   },
   "browserslist": [
@@ -34,6 +34,9 @@
     "IE 10"
   ],
   "dependencies": {
-    "gulp-sourcemaps": "^3.0.0"
+    "gulp-fs": "^0.0.2",
+    "gulp-sourcemaps": "^2.6.5",
+    "gulp-zip": "^5.1.0",
+    "install": "^0.13.0"
   }
 }

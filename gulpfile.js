@@ -1,7 +1,9 @@
 "use strict"
 
 const {src, dest} = require("gulp");
+const fs  = require('fs');
 const gulp = require("gulp");
+const zip = require('gulp-zip');
 const gulpBeautify = require("gulp-beautify");
 const gulpStrip = require("gulp-strip-css-comments");
 const gulpRename = require("gulp-rename");
@@ -18,10 +20,10 @@ const browserSync = require("browser-sync").create();
 const autoPrefixer = require("gulp-autoprefixer");
 const sourcemaps = require('gulp-sourcemaps');
 
-
 // PROJECT PATHS
 const srcPath = "src/";
 const distPath = "dist/";
+const projectName = 'Название проекта'
 
 // BUILD
 const path = {
@@ -38,7 +40,6 @@ const path = {
 
     //COMPILE FROM
     src: {
-        html: srcPath + "*.html",
         pug: srcPath + "pug/*.pug",
         scss: srcPath + "assets/styles/scss/*.+(sass|scss)",
         css: srcPath + "assets/styles/css/*.css",
@@ -49,7 +50,6 @@ const path = {
 
     // WATCHER
     watch: {
-        html: srcPath + "**/*.html",
         pug: srcPath + "pug/**/*.pug",
         scss: srcPath + "assets/styles/scss/**/*.+(sass|scss)",
         css: srcPath + "assets/styles/css/**/*.css",
@@ -71,22 +71,6 @@ function serve(){
     });
 };
 
-// HTML
-function html () {
-    panini.refresh()
-    return gulp.src(path.src.html, {base: srcPath})
-    .pipe(gulpPlumber())
-    .pipe(panini({
-        root:srcPath,
-        layouts: srcPath + "tpl/layouts/",
-        partials:srcPath + "tpl/partials/"
-    }))
-    .pipe(gulpBeautify.html({ indent_size: 4 }))
-    .pipe(dest(path.build.html))
-    .pipe(browserSync.reload({stream: true}))
-};
-
-
 // PUG
 function pug () {
     return gulp.src(path.src.pug)
@@ -100,7 +84,6 @@ function pug () {
     .pipe(dest(path.build.pug))
     .pipe(browserSync.reload({stream: true}))
 };
-
 
 // SASS/SCSS
 function scss() {
@@ -129,7 +112,6 @@ function scss() {
     .pipe(browserSync.reload({stream: true}))
 };
 
-
 //JS
 function js () {
     return gulp.src(path.src.js)
@@ -155,7 +137,6 @@ function js () {
     .pipe(browserSync.reload({stream: true}))
 };
 
-
 //IMAGES
 function images () {
     return gulp.src(path.src.images)
@@ -174,7 +155,6 @@ function images () {
     .pipe(browserSync.reload({stream: true}))
 };
 
-
 //FONTS
 function fonts() {
     return gulp.src(path.src.fonts)
@@ -188,7 +168,6 @@ function clean() {
 };
 
 function watchFiles(){
-    gulp.watch([path.watch.html], html)
     gulp.watch([path.watch.pug], pug)
     gulp.watch([path.watch.scss], scss)
     gulp.watch([path.watch.js], js)
@@ -196,17 +175,28 @@ function watchFiles(){
     gulp.watch([path.watch.fonts], fonts)
 };
 
+function buildProject () {
+    var dirs = fs.readdirSync('./');
+    console.log(dirs);
+	return gulp.src('dist/**/*')
+		.pipe(zip(projectName + '.zip'))
+		.pipe(gulp.dest(distPath))
+};
+
 //run tasks
-const build = gulp.series(clean, gulp.parallel(html,pug,scss,js,images,fonts));
+
+const build = gulp.series(clean, gulp.parallel(pug,scss,js,images,fonts));
 const watch = gulp.parallel(build, watchFiles, serve);
 
-exports.html = html
+
 exports.pug = pug
 exports.scss = scss
 exports.js = js
 exports.images = images
 exports.fonts = fonts
 exports.clean = clean
+exports.buildProject = buildProject;
+
 exports.build = build
 exports.watch = watch
 exports.default = watch

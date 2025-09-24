@@ -1,35 +1,35 @@
-@import "./utils/vars";
-@import "./utils/mixins";
+@use "./utils/vars" as *;
+@use "./utils/mixins";
 
-@import "./App/reset";
-@import "./App/base";
-@import "./App/fonts";
-@import "./App/typograpgy";
-@import "./App/animations";
-@import "./App/layout";
-@import "./App/contentStyles";
+@use "./App/reset";
+@use "./App/base";
+@use "./App/fonts";
+@use "./App/typograpgy";
+@use "./App/animations";
+@use "./App/layout";
+@use "./App/contentStyles";
 
-@import "./components/forms";
-@import "./components/inputs";
-@import "./components/checkbox";
-@import "./components/radio";
-@import "./components/select-list";
-@import "./components/buttons";
-@import "./components/links";
+@use "./components/forms";
+@use "./components/inputs";
+@use "./components/checkbox";
+@use "./components/radio";
+@use "./components/select-list";
+@use "./components/buttons";
+@use "./components/links";
 
-@import "./components/js-accordion";
-@import "./components/cookie";
-@import "./components/breadcrumbs";
-@import "./components/pagination";
-@import "./components/preloaders";
-
-
-@import "./widgets/PageHeader/page-header";
-@import "./widgets/PageHeader/header-panel";
-@import "./widgets/PageFooter/page-footer";
-@import "./widgets/PageSidebar/page-sidebar";
-@import "./widgets/PageModals/PageModals";
+@use "./components/js-accordion";
+@use "./components/cookie";
+@use "./components/breadcrumbs";
+@use "./components/pagination";
+@use "./components/preloaders";
 
 
-@import "./pages/HomePage/index";
+@use "./widgets/PageHeader/page-header";
+@use "./widgets/PageHeader/header-panel";
+@use "./widgets/PageFooter/page-footer";
+@use "./widgets/PageSidebar/page-sidebar";
+@use "./widgets/PageModals/PageModals";
+
+
+@use "./pages/HomePage/index";
 
